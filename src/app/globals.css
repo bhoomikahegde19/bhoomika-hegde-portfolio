@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #141414;
+  --color-obsidian-soft: #1c1a19;
+  --color-ivory: #f4f0e8;
+  --color-ivory-deep: #ebe4d7;
+  --color-burgundy: #702d3d;
+  --color-burgundy-dark: #541f2c;
+  --color-gold: #b79a70;
+  --color-gold-soft: #cbb492;
+  --color-stone: #77736f;
+  --color-stone-light: #a39e98;
+
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+:root {
+  --obsidian: #141414;
+  --obsidian-soft: #1c1a19;
+  --ivory: #f4f0e8;
+  --ivory-deep: #ebe4d7;
+  --burgundy: #702d3d;
+  --gold: #b79a70;
+  --stone: #77736f;
+  color-scheme: light;
+}
+
+html {
+  background-color: var(--ivory);
+  color: var(--obsidian);
+  scroll-padding-top: 72px;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--obsidian);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #702d3d;
+  color: #f4f0e8;
+}
+
+/* Subtle editorial paper texture */
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.022;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* Clean minimal scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #ebe4d7;
+}
+::-webkit-scrollbar-thumb {
+  background: #b79a70;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #702d3d;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #b79a70;
+  outline-offset: 2px;
+}
+
+.editorial-serif {
+  font-family: var(--font-serif);
+}
+.editorial-display {
+  font-family: var(--font-display);
+}

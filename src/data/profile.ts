@@ -1,0 +1,32 @@
+export const PROFILE = {
+  name: "Bhoomika Hegde",
+  firstName: "BHOOMIKA",
+  lastName: "HEGDE",
+  monogram: "BH",
+  heroTitle: "AI/ML Engineer & Creative Technologist",
+  professionalTitle: "AI/ML Engineer | Agentic AI Developer | Software Developer",
+  tagline:
+    "Building intelligent systems at the intersection of artificial intelligence, software engineering and real-world innovation.",
+  location: "Bengaluru, Karnataka, India",
+  phone: "+91 91130 26088",
+  phoneHref: "tel:+919113026088",
+  email: "bhoomikahegde70@gmail.com",
+  emailHref: "mailto:bhoomikahegde70@gmail.com",
+  github: "https://github.com/bhoomikahegde19",
+  linkedin: "https://www.linkedin.com/in/bhoomika-hegde-5662412a2/",
+  leetcode: "https://leetcode.com/u/Bhoomika_Hegde19/",
+  resumeUrl: "/resume/Bhoomika_Hegde_Resume.pdf",
+  resumeFilename: "Bhoomika_Hegde_Resume.pdf",
+  profileImage: "/images/profile.jpg",
+  aboutParagraphs: [
+    "I am Bhoomika Hegde, an Artificial Intelligence and Machine Learning engineering student at Dayananda Sagar College of Engineering, Bengaluru. My interests lie in building intelligent, scalable and practical AI systems that solve real-world problems.",
+    "My experience spans Agentic AI, Generative AI, machine learning, semantic search, natural language processing, computer vision and full-stack application development. Through my industry experience at Rockwell Automation and hands-on engineering projects, I have worked on transforming complex technical challenges into meaningful software solutions.",
+    "I am passionate about continuous learning, experimentation and developing technology that creates real impact.",
+  ],
+  highlights: [
+    { value: "02", label: "Industry Experiences", detail: "Rockwell Automation & InnoKnowvex" },
+    { value: "07", label: "Featured Projects", detail: "AI/ML, Agentic Systems & Full-Stack" },
+    { value: "AI & ML", label: "Engineering Focus", detail: "Dayananda Sagar College of Engineering" },
+    { value: "2027", label: "Graduating Class", detail: "B.E. — CGPA 9.03" },
+  ],
+} as const;

@@ -1,0 +1,49 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output & caches
+/.next/
+/out/
+/build
+.turbo/
+
+# TypeScript & test artifacts
+*.tsbuildinfo
+next-env.d.ts
+/coverage
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Logs & debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local duplicate original source files (web-served copies are kept inside public/)
+/Bhoomika_Hegde_Resume.pdf
+/profile.jpg
+/Microsoft - Azure services.pdf
+/Infosys - Big Data.pdf
+/Infosys - Cloud Computing.pdf
+/SC-900 Microsoft Security, Compliance, and Identity Fundamentals.pdf
+/Spring Security.pdf
+/SwipeGen.pdf
