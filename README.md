@@ -1,4 +1,4 @@
-# Bhoomika Hegde — Personal Portfolio
+# Bhoomika Hegde — Portfolio
 
 A refined, editorial personal portfolio for **Bhoomika Hegde**, Artificial Intelligence & Machine Learning engineering student at Dayananda Sagar College of Engineering, Bengaluru.
 
